@@ -2,7 +2,7 @@ services:
   - type: web
     name: maa-laxmi-industries
     runtime: node
-    plan: free.
+    plan: free
     buildCommand: npm install
     startCommand: npm start
     healthCheckPath: /
