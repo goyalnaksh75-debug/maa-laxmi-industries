@@ -1,20 +1,17 @@
-const WA_NUMBER = "917407715393";
+const WA_NUMBER = "918250569301";
 const imageFallback = "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=80";
 const banners = [
   { eyebrow:"FURNITURE FOR EVERYDAY LIVING", title:"Smart Storage.<br><em>Elegant Living.</em>", copy:"Thoughtful furniture choices, dependable supply and service for homes and businesses across North Bengal and Sikkim.", image:"https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2000&q=90" },
-  { eyebrow:"SOFAS BY MAA LAXMI INDUSTRIES", title:"Comfort Designed<br><em>Around You.</em>", copy:"Explore sofa styles and discuss custom size, fabric, colour and design requirements with our team.", image:"https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=2000&q=90" },
+  { eyebrow:"ALMIRAHS BY MAA LAXMI STEELS", title:"Comfort Designed<br><em>Around You.</em>", copy:"Explore sofa styles and discuss custom size, fabric, colour and design requirements with our team.", image:"https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=2000&q=90" },
   { eyebrow:"YOUR FURNITURE SUPPLY PARTNER", title:"Serving North Bengal<br><em>& Sikkim.</em>", copy:"Furniture supply for customers, dealers and furniture shops. Connect with us for product and bulk enquiries.", image:"https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=2000&q=90" }
 ];
 let bannerIndex = 0, bannerTimer, products = [], activeFilter = "All", galleryFilter = "All";
 const galleryItems = [
-  ["Sofas","https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=85","Contemporary sofa"],
   ["Steel Almirahs","https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=900&q=85","Storage inspiration"],
   ["Wooden Almirahs","https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=85","Wooden furniture"],
   ["Other Furniture","https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=85","Bedroom furniture"],
-  ["Sofas","https://images.unsplash.com/photo-1550254478-ead40cc54513?auto=format&fit=crop&w=900&q=85","Lounge seating"],
   ["Other Furniture","https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=85","Dining furniture"],
   ["Wooden Almirahs","https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=85","Interior inspiration"],
-  ["Sofas","https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=900&q=85","Living room seating"]
 ];
 const $ = s => document.querySelector(s);
 function showBanner(index){bannerIndex=(index+banners.length)%banners.length;const b=banners[bannerIndex];$("#heroImage").style.backgroundImage=`url("${b.image}")`;$("#heroEyebrow").textContent=b.eyebrow;$("#heroTitle").innerHTML=b.title;$("#heroCopy").textContent=b.copy;$("#heroCount").textContent=`0${bannerIndex+1} / 0${banners.length}`;}
